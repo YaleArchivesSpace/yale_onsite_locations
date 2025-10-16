@@ -1,6 +1,6 @@
 {
   "onsite" => {
     "type" => "boolean",
-    "default" => "true",
+    "default" => nil,
   },
 }

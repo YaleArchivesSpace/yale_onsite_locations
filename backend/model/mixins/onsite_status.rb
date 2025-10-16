@@ -80,7 +80,7 @@ module OnsiteStatus
       onsite_status_map = calculate_onsite_status(objs)
 
       objs.zip(jsons).each do |obj, json|
-        json['onsite_status'] = onsite_status_map.fetch(obj.id, 'onsite')
+        json['onsite_status'] = onsite_status_map.fetch(obj.id, 'location_unknown')
       end
 
       jsons
